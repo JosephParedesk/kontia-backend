@@ -1,0 +1,27 @@
+# Build de Gradle / cachés / IDE (por servicio, cualquier profundidad)
+**/build/
+**/.gradle/
+**/.idea/
+**/out/
+
+# Secretos reales por servicio (DB, mail, JWT, cifrado de certificados) —
+# ver */.env y MIGRACION-MONOLITO-MODULAR.md
+**/.env
+**/.env.*
+!**/.env.example
+
+# Zips sueltos de respaldo (no son parte del código)
+*.zip
+
+# Documentos con credenciales reales, no van al historial de git
+Factus\ credenciales.pdf
+
+# Datos reales de empresas subidos en tiempo de ejecución (logos, fotos de
+# producto, certificados .p12 de firma electrónica) — no son código fuente,
+# no van al historial de git.
+**/uploads/
+**/certificados-seguros/
+
+# OS
+.DS_Store
+Thumbs.db
